@@ -1,30 +1,16 @@
-# StayFinder
+# StayFinder – Student Housing Platform
 
-StayFinder is a student housing and rental platform built with Flask, SQLite, HTML, CSS, and Bootstrap.
+A full-stack rental platform built with Flask, SQLite, and Bootstrap that allows users to register, log in, and manage property listings.
 
 ## Features
-
-- User registration and login
-- Add property listings
-- View available listings
+- User authentication (register/login/logout)
+- Add and delete property listings
 - Search by location
-- Filter by maximum price
-- Delete listings
-- Responsive and professional UI
+- Filter by price
+- Responsive UI
 
 ## Tech Stack
-
-- Python
-- Flask
+- Python (Flask)
 - SQLite
-- HTML
-- CSS
+- HTML/CSS
 - Bootstrap
-
-## How to Run
-
-1. Clone the repository
-2. Install dependencies:
-
-```bash
-pip install flask werkzeug
