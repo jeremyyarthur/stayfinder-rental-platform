@@ -1,0 +1,64 @@
+body {
+    background: #f5f7fb;
+    color: #1f2937;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.custom-navbar {
+    background: linear-gradient(135deg, #111827, #1f2937);
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #0f172a, #1d4ed8);
+    margin-bottom: 3rem;
+}
+
+.hero-subtext {
+    max-width: 600px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.search-card {
+    background: white;
+    color: #111827;
+    border-radius: 1.5rem;
+    padding: 2rem;
+}
+
+.form-card {
+    background: white;
+    border-radius: 1.5rem;
+    padding: 2rem;
+}
+
+.listing-card {
+    border-radius: 1.25rem;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.listing-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.08) !important;
+}
+
+.listing-image-placeholder {
+    height: 180px;
+    background: linear-gradient(135deg, #dbeafe, #bfdbfe, #93c5fd);
+}
+
+.empty-state {
+    background: white;
+}
+
+.form-control,
+textarea,
+.btn {
+    box-shadow: none !important;
+}
+
+.form-control:focus,
+textarea:focus {
+    border-color: #1d4ed8;
+    box-shadow: 0 0 0 0.2rem rgba(29, 78, 216, 0.15) !important;
+}
